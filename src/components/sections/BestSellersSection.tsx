@@ -47,6 +47,7 @@ export function BestSellersSection() {
                             badgeText={dish.badgeText}
                             title={dish.title}
                             description={dish.description}
+                            imageUrl={dish.imageUrl}
                         />
                     ))}
                 </div>
