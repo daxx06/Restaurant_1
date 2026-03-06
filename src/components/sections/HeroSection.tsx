@@ -33,7 +33,7 @@ export function HeroSection() {
                 {/* Text Content */}
                 <div className="flex flex-col items-start gap-8 relative z-20">
                     <div className="relative">
-                        <h1 className="font-garamond text-7xl md:text-8xl lg:text-[110px] text-accent-gold leading-[0.9] font-bold uppercase tracking-tight drop-shadow-2xl">
+                        <h1 className="font-garamond text-5xl sm:text-6xl md:text-8xl lg:text-[110px] text-accent-gold leading-[0.9] font-bold uppercase tracking-tight drop-shadow-2xl">
                             BOLD FLAVOURS.<br />WARM NIGHTS.<br />
                             <span className="text-bg-primary" style={{ WebkitTextStroke: '2px var(--accent-gold)' }}>DEHRADUN'S FINEST.</span>
                         </h1>
